@@ -1,0 +1,21 @@
+{
+  "name": "readme-generator-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool that generates professional README.md files through interactive prompts",
+  "main": "index.js",
+  "bin": {
+    "readme-gen": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["readme", "generator", "cli", "markdown", "documentation"],
+  "author": "README Generator CLI",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1"
+  }
+}
